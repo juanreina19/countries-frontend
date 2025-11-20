@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import axios from 'axios';
 import './App.css';
 
-const API_URL = 'http://localhost:5000/api/countries';
+const API_URL = 'https://countries-backend-eight.vercel.app/api/countries';
 
 function App() {
   const [searchTerm, setSearchTerm] = useState('');
